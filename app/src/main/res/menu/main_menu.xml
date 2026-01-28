@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/app/res-auto">
+    
+    <item
+        android:id="@+id/action_voice_note"
+        android:icon="@android:drawable/ic_btn_speak_now"
+        android:title="Sesli Not"
+        app:showAsAction="ifRoom" />
+    
+    <item
+        android:id="@+id/action_encrypted_note"
+        android:icon="@android:drawable/ic_lock_lock"
+        android:title="Şifreli Not"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="Ayarlar"
+        app:showAsAction="never" />
+    
+</menu>

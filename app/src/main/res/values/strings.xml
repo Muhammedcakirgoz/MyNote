@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyNote</string>
+    <string name="widget_description">Notlarınızı ana ekranda gösterin</string>
+    <string name="quick_widget_description">Hızlı not ekleme widget\'i</string>
+</resources>
